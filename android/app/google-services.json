@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "445008257656",
+    "project_id": "tibetan-bible-app",
+    "storage_bucket": "tibetan-bible-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445008257656:android:5b3b00b22de43350d8438d",
+        "android_client_info": {
+          "package_name": "com.yooneerum.tibetanBible.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ2t-l8x7dH--JDvTrPCKPHL-u6mdexk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445008257656:android:342c8a117711f550d8438d",
+        "android_client_info": {
+          "package_name": "com.yooneerum.tibetanBibleApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ2t-l8x7dH--JDvTrPCKPHL-u6mdexk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
